@@ -13,7 +13,7 @@ Romantic Chaser|小枝|20240106
 Snow Rain|植田佳奈
 Twinkle Snow|津田朱里
 York of love.|石橋優子
-愛の輪郭（フィールド）|KOKIA
+愛の輪郭（フィールド）|KOKIA|20240216,20240915,20241214
 祈りの彼方|志方あきこ
 片翼の天使
 さくら|真宮寺さくら(横山智佐)
@@ -42,7 +42,7 @@ ALMATERIA
 五つの橋
 満ち潮の夜
 ガラスの森
-WANNA BE AN ANGEL
+WANNA BE AN ANGEL|新居昭乃
 僕は、鳥になる。
 Tomorrow Song 〜あしたのうた〜|工藤真由|20250506
 新月の子守唄（第一章）：月と共に眠る
